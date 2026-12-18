@@ -1,0 +1,2 @@
+export interface UsageRecord { service: string; date: string; region: string; requests: number; errors: number; p95Ms: number | null; costUsd: number }
+export interface UsageSummary { totalRequests: number; totalErrors: number; errorRate: number; averageP95Ms: number | null; totalCostUsd: number; recordCount: number; duplicateRecordsRemoved: number; invalidCostRecords: number; missingLatencyRecords: number; dataQualityIssues: string[] }
